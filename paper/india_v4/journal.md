@@ -1,0 +1,9 @@
+# Paper trading journal: india_v4
+
+Simulated only, no real orders. Strategy: configs/india_buffer_v4.yaml, 80% stable / 20% active. Start 2026-12-01.
+
+## 2026-12-01
+- Equity 44,000.00 (+0.00%) vs index 44,000.00 (+0.00%); day P&L +0.00
+- Decision: rebalance → GOLDBEES.NS 10%, NIFTYBEES.NS 80%, TITAN.NS 10% (fills at next open)
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
+
