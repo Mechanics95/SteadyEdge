@@ -42,3 +42,8 @@ Simulated only, no real orders. Strategy: configs/us_trend_v2.yaml, 80% stable /
 - Decision: hold
 - Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
 
+## 2026-12-09
+- Equity 500.01 (+0.00%) vs index 505.62 (+1.12%); day P&L +2.25
+- Decision: hold
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
+
