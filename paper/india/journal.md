@@ -42,3 +42,8 @@ Simulated only, no real orders. Strategy: configs/india_trend_v2.yaml, 80% stabl
 - Decision: hold
 - Active sleeve settings in use: `{'lookback': 252, 'top_n': 4}`
 
+## 2026-12-11
+- Equity 44,206.25 (+0.47%) vs index 44,596.71 (+1.36%); day P&L +261.69
+- Decision: rebalance → GOLDBEES.NS 5%, ICICIBANK.NS 5%, KOTAKBANK.NS 5%, NIFTYBEES.NS 80%, TITAN.NS 5% (fills at next open)
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 4}`
+
