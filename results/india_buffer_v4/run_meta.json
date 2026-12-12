@@ -1,9 +1,9 @@
 {
-  "run_id": "20261205T094050Z-ba5752",
+  "run_id": "20261212T155820Z-482fd4",
   "family": "india",
   "config_name": "india_buffer_v4",
-  "git_commit": "a220944",
-  "data_fingerprint": "64691a20c96b",
+  "git_commit": "28d9a28",
+  "data_fingerprint": "caa4c0e82147",
   "used_holdout": false,
   "oos_start": "2014-01-11",
   "data_end": "2024-12-31",

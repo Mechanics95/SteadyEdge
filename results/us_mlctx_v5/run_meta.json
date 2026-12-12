@@ -1,9 +1,9 @@
 {
-  "run_id": "20261205T094313Z-a48747",
+  "run_id": "20261212T160004Z-0b515b",
   "family": "us",
   "config_name": "us_mlctx_v5",
-  "git_commit": "a220944",
-  "data_fingerprint": "76c5843d18fb",
+  "git_commit": "28d9a28",
+  "data_fingerprint": "46cfa2f5bf12",
   "used_holdout": false,
   "oos_start": "2013-01-14",
   "data_end": "2024-12-31",
@@ -38,7 +38,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.2
+      "train_sharpe": 0.169
     },
     {
       "train": "2012-01-14..2017-01-14",
@@ -46,7 +46,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.531
+      "train_sharpe": 0.513
     },
     {
       "train": "2013-01-14..2018-01-14",
@@ -54,7 +54,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.788
+      "train_sharpe": 0.77
     },
     {
       "train": "2014-01-14..2019-01-14",
@@ -62,7 +62,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.525
+      "train_sharpe": 0.506
     },
     {
       "train": "2015-01-14..2020-01-14",
@@ -70,7 +70,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.797
+      "train_sharpe": 0.761
     },
     {
       "train": "2016-01-14..2021-01-14",
@@ -78,7 +78,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.63
+      "train_sharpe": 0.615
     },
     {
       "train": "2017-01-14..2022-01-14",
@@ -86,7 +86,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.843
+      "train_sharpe": 0.836
     },
     {
       "train": "2018-01-14..2023-01-14",
@@ -94,7 +94,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.561
+      "train_sharpe": 0.55
     },
     {
       "train": "2019-01-14..2024-01-14",
@@ -102,7 +102,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.686
+      "train_sharpe": 0.722
     }
   ],
   "data_fixes": [],

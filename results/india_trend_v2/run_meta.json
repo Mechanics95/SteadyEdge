@@ -1,9 +1,9 @@
 {
-  "run_id": "20261205T094209Z-8f9713",
+  "run_id": "20261212T155919Z-7ef6a2",
   "family": "india",
   "config_name": "india_trend_v2",
-  "git_commit": "a220944",
-  "data_fingerprint": "d1e8579035e9",
+  "git_commit": "28d9a28",
+  "data_fingerprint": "3ad8c1b0d82f",
   "used_holdout": false,
   "oos_start": "2014-01-11",
   "data_end": "2024-12-31",

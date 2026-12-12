@@ -1,9 +1,9 @@
 {
-  "run_id": "20261205T094111Z-447dc1",
+  "run_id": "20261212T155836Z-fd3d22",
   "family": "india",
   "config_name": "india_ml_v3",
-  "git_commit": "a220944",
-  "data_fingerprint": "6d6b1ffc8db1",
+  "git_commit": "28d9a28",
+  "data_fingerprint": "b729a83ba206",
   "used_holdout": false,
   "oos_start": "2014-01-11",
   "data_end": "2024-12-31",
@@ -14,7 +14,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.953
+      "train_sharpe": 0.978
     },
     {
       "train": "2010-01-11..2015-01-11",
@@ -22,7 +22,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.357
+      "train_sharpe": 1.39
     },
     {
       "train": "2011-01-11..2016-01-11",
@@ -30,7 +30,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.334
+      "train_sharpe": 1.324
     },
     {
       "train": "2012-01-11..2017-01-11",
@@ -38,7 +38,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.52
+      "train_sharpe": 1.513
     },
     {
       "train": "2013-01-11..2018-01-11",
@@ -46,7 +46,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.682
+      "train_sharpe": 1.639
     },
     {
       "train": "2014-01-11..2019-01-11",
@@ -54,31 +54,31 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.526
+      "train_sharpe": 1.445
     },
     {
       "train": "2015-01-11..2020-01-11",
       "test": "2020-01-11..2021-01-11",
       "chosen": {
-        "top_n": 3
+        "top_n": 2
       },
-      "train_sharpe": 0.657
+      "train_sharpe": 0.747
     },
     {
       "train": "2016-01-11..2021-01-11",
       "test": "2021-01-11..2022-01-11",
       "chosen": {
-        "top_n": 3
+        "top_n": 2
       },
-      "train_sharpe": 0.703
+      "train_sharpe": 0.784
     },
     {
       "train": "2017-01-11..2022-01-11",
       "test": "2022-01-11..2023-01-11",
       "chosen": {
-        "top_n": 3
+        "top_n": 2
       },
-      "train_sharpe": 0.694
+      "train_sharpe": 0.812
     },
     {
       "train": "2018-01-11..2023-01-11",
@@ -86,7 +86,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.451
+      "train_sharpe": 0.62
     },
     {
       "train": "2019-01-11..2024-01-11",
@@ -94,7 +94,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.365
+      "train_sharpe": 0.529
     }
   ],
   "data_fixes": [
