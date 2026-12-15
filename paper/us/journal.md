@@ -57,3 +57,8 @@ Simulated only, no real orders. Strategy: configs/us_trend_v2.yaml, 80% stable /
 - Decision: rebalance → IEF 80%, XLE 10%, XLK 10% (fills at next open)
 - Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
 
+## 2026-12-15
+- Equity 496.76 (-0.65%) vs index 485.46 (-2.91%); day P&L -0.57
+- Decision: hold
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
+

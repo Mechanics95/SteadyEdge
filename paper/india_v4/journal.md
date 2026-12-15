@@ -42,3 +42,8 @@ Simulated only, no real orders. Strategy: configs/india_buffer_v4.yaml, 80% stab
 - Decision: rebalance → GOLDBEES.NS 10%, NIFTYBEES.NS 80%, TITAN.NS 10% (fills at next open)
 - Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
 
+## 2026-12-15
+- Equity 43,984.61 (-0.03%) vs index 43,896.12 (-0.24%); day P&L +118.77
+- Decision: hold
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 2}`
+
