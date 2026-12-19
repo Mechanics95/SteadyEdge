@@ -1,9 +1,9 @@
 {
-  "run_id": "20261212T155905Z-c42f72",
+  "run_id": "20261219T065030Z-1005ae",
   "family": "india",
   "config_name": "india_sleeves_v1",
-  "git_commit": "28d9a28",
-  "data_fingerprint": "bc8d472c6f50",
+  "git_commit": "99aabb5",
+  "data_fingerprint": "640b252e2be9",
   "used_holdout": false,
   "oos_start": "2014-01-11",
   "data_end": "2024-12-31",

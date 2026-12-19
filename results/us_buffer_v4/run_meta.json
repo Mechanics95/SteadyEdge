@@ -1,9 +1,9 @@
 {
-  "run_id": "20261212T155932Z-3d0894",
+  "run_id": "20261219T065053Z-6b97b0",
   "family": "us",
   "config_name": "us_buffer_v4",
-  "git_commit": "28d9a28",
-  "data_fingerprint": "d5b296492aac",
+  "git_commit": "99aabb5",
+  "data_fingerprint": "4e96cdf7e400",
   "used_holdout": false,
   "oos_start": "2013-01-14",
   "data_end": "2024-12-31",

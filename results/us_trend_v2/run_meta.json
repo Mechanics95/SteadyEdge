@@ -1,9 +1,9 @@
 {
-  "run_id": "20261212T160028Z-bb0970",
+  "run_id": "20261219T065140Z-56df75",
   "family": "us",
   "config_name": "us_trend_v2",
-  "git_commit": "28d9a28",
-  "data_fingerprint": "34c5a4e6cf56",
+  "git_commit": "99aabb5",
+  "data_fingerprint": "bcf3d4e84161",
   "used_holdout": false,
   "oos_start": "2013-01-14",
   "data_end": "2024-12-31",
