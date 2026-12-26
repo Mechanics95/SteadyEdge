@@ -2,7 +2,7 @@
 
 > Research output, not financial advice. Backtests are simulations on past data and do not guarantee future results.
 
-- Run: `20261219T065140Z-56df75` · commit `99aabb5` · data `bcf3d4e84161`
+- Run: `20261226T074317Z-be8025` · commit `132d9bb` · data `07da43779ad0`
 - Out-of-sample window: 2013-01-14 to 2024-12-31 (walk-forward; holdout sealed from 2025-01-01)
 - Capital $500, kill switch at $250 loss, fractional shares, costs: us model
 - Trials counted for this family so far: 130
@@ -19,7 +19,7 @@
 | blend_fixed_70 | 0.103 | 0.1228 | 0.86 | -0.2125 | -0.1803 | 6.26 | 0.0059 | -0.0403 | 0.935 | 0.002 | 1613.85 | None |
 | blend_fixed_60 | 0.1035 | 0.126 | 0.845 | -0.1956 | -0.1599 | 6.62 | 0.0063 | -0.0398 | 0.929 | 0.002 | 1623.4 | None |
 | blend_fixed_50 | 0.1039 | 0.1309 | 0.821 | -0.2009 | -0.1392 | 6.96 | 0.0066 | -0.0394 | 0.918 | 0.001 | 1630.1 | None |
-| blend_vol_target | 0.1019 | 0.1261 | 0.833 | -0.1956 | -0.1599 | 6.65 | 0.0063 | -0.0414 | 0.923 | 0.001 | 1594.0 | None |
+| blend_vol_target | 0.1019 | 0.1261 | 0.833 | -0.1956 | -0.1599 | 6.65 | 0.0063 | -0.0414 | 0.923 | 0.001 | 1593.95 | None |
 | blend_drawdown_throttle | 0.1009 | 0.1225 | 0.846 | -0.2125 | -0.1803 | 6.26 | 0.0059 | -0.0424 | 0.929 | 0.002 | 1577.85 | None |
 
 ## Walk-forward choices for the active sleeve

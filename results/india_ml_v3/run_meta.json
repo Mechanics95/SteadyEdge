@@ -1,9 +1,9 @@
 {
-  "run_id": "20261219T065005Z-ef9a26",
+  "run_id": "20261226T074145Z-090180",
   "family": "india",
   "config_name": "india_ml_v3",
-  "git_commit": "99aabb5",
-  "data_fingerprint": "01b0dadbab80",
+  "git_commit": "132d9bb",
+  "data_fingerprint": "898593ad94bf",
   "used_holdout": false,
   "oos_start": "2014-01-11",
   "data_end": "2024-12-31",
@@ -14,7 +14,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 0.921
+      "train_sharpe": 0.956
     },
     {
       "train": "2010-01-11..2015-01-11",
@@ -22,7 +22,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.328
+      "train_sharpe": 1.362
     },
     {
       "train": "2011-01-11..2016-01-11",
@@ -30,7 +30,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.304
+      "train_sharpe": 1.339
     },
     {
       "train": "2012-01-11..2017-01-11",
@@ -38,7 +38,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.489
+      "train_sharpe": 1.525
     },
     {
       "train": "2013-01-11..2018-01-11",
@@ -46,7 +46,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.651
+      "train_sharpe": 1.652
     },
     {
       "train": "2014-01-11..2019-01-11",
@@ -54,7 +54,7 @@
       "chosen": {
         "top_n": 3
       },
-      "train_sharpe": 1.472
+      "train_sharpe": 1.469
     },
     {
       "train": "2015-01-11..2020-01-11",
@@ -62,7 +62,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.731
+      "train_sharpe": 0.729
     },
     {
       "train": "2016-01-11..2021-01-11",
@@ -86,7 +86,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.55
+      "train_sharpe": 0.551
     },
     {
       "train": "2019-01-11..2024-01-11",
@@ -94,7 +94,7 @@
       "chosen": {
         "top_n": 2
       },
-      "train_sharpe": 0.468
+      "train_sharpe": 0.47
     }
   ],
   "data_fixes": [

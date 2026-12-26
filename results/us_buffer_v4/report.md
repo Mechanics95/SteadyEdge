@@ -2,7 +2,7 @@
 
 > Research output, not financial advice. Backtests are simulations on past data and do not guarantee future results.
 
-- Run: `20261219T065053Z-6b97b0` · commit `99aabb5` · data `4e96cdf7e400`
+- Run: `20261226T074231Z-e60e7e` · commit `132d9bb` · data `204b2187143c`
 - Out-of-sample window: 2013-01-14 to 2024-12-31 (walk-forward; holdout sealed from 2025-01-01)
 - Capital $500, kill switch at $250 loss, fractional shares, costs: us model
 - Trials counted for this family so far: 130
@@ -12,7 +12,7 @@
 | variant | cagr | vol | sharpe | max_drawdown | worst_12m | annual_turnover | cost_drag_pct_of_capital_per_year | excess_cagr | dsr | dsr_vs_index | final_equity | killed_on |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | benchmark_buy_hold | 0.1432 | 0.1671 | 0.885 | -0.337 | -0.1973 | 0.08 | 0.0 | 0.0 | 0.946 | None | 2476.7 | None |
-| stable_only | 0.1003 | 0.1239 | 0.834 | -0.2621 | -0.2396 | 5.1 | 0.0047 | -0.0429 | 0.923 | 0.005 | 1567.0 | None |
+| stable_only | 0.1003 | 0.1239 | 0.834 | -0.2621 | -0.2396 | 5.1 | 0.0047 | -0.0429 | 0.923 | 0.005 | 1567.05 | None |
 | active_only | 0.0901 | 0.1729 | 0.586 | -0.3368 | -0.205 | 5.03 | 0.0045 | -0.0531 | 0.725 | 0.001 | 1402.1 | None |
 | blend_fixed_90 | 0.0977 | 0.1169 | 0.856 | -0.2478 | -0.2202 | 4.81 | 0.0044 | -0.0455 | 0.933 | 0.003 | 1523.7 | None |
 | blend_fixed_80 | 0.0993 | 0.1209 | 0.844 | -0.2367 | -0.2067 | 5.07 | 0.0047 | -0.0439 | 0.928 | 0.002 | 1550.05 | None |

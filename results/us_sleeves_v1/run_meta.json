@@ -1,9 +1,9 @@
 {
-  "run_id": "20261219T065130Z-da8273",
+  "run_id": "20261226T074307Z-f88663",
   "family": "us",
   "config_name": "us_sleeves_v1",
-  "git_commit": "99aabb5",
-  "data_fingerprint": "d1df347ce82f",
+  "git_commit": "132d9bb",
+  "data_fingerprint": "9320cf94cf89",
   "used_holdout": false,
   "oos_start": "2013-01-14",
   "data_end": "2024-12-31",
