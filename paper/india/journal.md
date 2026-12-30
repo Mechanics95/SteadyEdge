@@ -82,3 +82,8 @@ Simulated only, no real orders. Strategy: configs/india_trend_v2.yaml, 80% stabl
 - Decision: hold
 - Active sleeve settings in use: `{'lookback': 252, 'top_n': 4}`
 
+## 2026-12-28
+- Equity 43,280.86 (-1.63%) vs index 43,538.90 (-1.05%); day P&L +77.09
+- Decision: hold
+- Active sleeve settings in use: `{'lookback': 252, 'top_n': 4}`
+

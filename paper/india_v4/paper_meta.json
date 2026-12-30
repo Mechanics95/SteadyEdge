@@ -7,12 +7,12 @@
   "max_loss": 22000,
   "created_at": "2026-12-01T11:03:50.461465+00:00",
   "last_run": {
-    "date": "2026-12-29",
-    "equity": 43204.87,
-    "index_hold": 42958.28,
-    "return_since_start": -0.0181,
-    "index_return_since_start": -0.0237,
-    "day_pnl": 103.82,
+    "date": "2026-12-28",
+    "equity": 43119.34,
+    "index_hold": 42876.66,
+    "return_since_start": -0.02,
+    "index_return_since_start": -0.0255,
+    "day_pnl": 18.28,
     "action": "hold",
     "active_params": {
       "lookback": 252,
