@@ -2,7 +2,7 @@
 
 > Research output, not financial advice. Backtests are simulations on past data and do not guarantee future results.
 
-- Run: `20261226T074133Z-bbb719` · commit `132d9bb` · data `fef8b3a25e96`
+- Run: `20270102T081530Z-ac566a` · commit `e77442a` · data `3439d9708c04`
 - Out-of-sample window: 2014-01-11 to 2024-12-31 (walk-forward; holdout sealed from 2025-01-01)
 - Capital Rs 44,000, kill switch at Rs 22000 loss, whole shares, costs: india model
 - Trials counted for this family so far: 130

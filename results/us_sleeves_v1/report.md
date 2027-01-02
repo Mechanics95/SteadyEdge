@@ -2,7 +2,7 @@
 
 > Research output, not financial advice. Backtests are simulations on past data and do not guarantee future results.
 
-- Run: `20261226T074307Z-f88663` · commit `132d9bb` · data `9320cf94cf89`
+- Run: `20270102T081820Z-097dc9` · commit `e77442a` · data `6ea3a0bcf46a`
 - Out-of-sample window: 2013-01-14 to 2024-12-31 (walk-forward; holdout sealed from 2025-01-01)
 - Capital $500, kill switch at $250 loss, fractional shares, costs: us model
 - Trials counted for this family so far: 130

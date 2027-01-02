@@ -20,7 +20,7 @@
     "killed_on": null,
     "calmar": 0.392,
     "beta": 1.0,
-    "alpha_annual": 0.0,
+    "alpha_annual": -0.0,
     "benchmark_cagr": 0.1423,
     "benchmark_max_drawdown": -0.3631,
     "excess_cagr": 0.0,
